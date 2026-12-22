@@ -1,0 +1,119 @@
+<resources>
+    <string name="app_name">Soru Defteri</string>
+    <string name="nav_home">Ana Sayfa</string>
+    <string name="nav_tyt">TYT</string>
+    <string name="nav_ayt">AYT</string>
+    <string name="nav_review">Tekrar</string>
+    <string name="action_add_question">Soru Ekle</string>
+    <string name="action_save">Kaydet</string>
+    <string name="action_cancel">İptal</string>
+    <string name="action_delete">Sil</string>
+    <string name="action_edit">Düzenle</string>
+    <string name="action_share">Paylaş</string>
+    <string name="action_rotate">Döndür</string>
+    <string name="action_take_photo">Fotoğraf Çek</string>
+    <string name="action_pick_gallery">Galeriden Seç</string>
+    <string name="action_mark_solved">Çözüldü</string>
+    <string name="action_mark_review">Tekrar Et</string>
+    <string name="action_view_all">Tümünü Gör</string>
+    <string name="action_clear_filter">Filtreyi Temizle</string>
+    <string name="action_close">Kapat</string>
+
+    <string name="home_greeting">YKS Sayısal</string>
+    <string name="home_hero_subtitle">Yanlışlarını biriktirme, ustalaşarak geç.</string>
+    <string name="home_stat_total">Toplam Soru</string>
+    <string name="home_stat_pending">Tekrar Bekliyor</string>
+    <string name="home_stat_solved">Öğrenildi</string>
+    <string name="home_section_exams">Sınav Bölümleri</string>
+    <string name="home_section_recent">Son Eklenenler</string>
+    <string name="home_section_focus">En Çok Yanlış Yapılan</string>
+    <string name="home_empty_recent_title">Defterin tertemiz!</string>
+    <string name="home_empty_recent_body">Çözemediğin veya yanlış yaptığın ilk sorunun fotoğrafını ekleyerek başla.</string>
+
+    <string name="tyt_title">TYT Dersleri</string>
+    <string name="tyt_subtitle">Temel Yeterlilik Testi • 5 Ders</string>
+    <string name="ayt_title">AYT Dersleri</string>
+    <string name="ayt_subtitle">Alan Yeterlilik Testi • 4 Ders</string>
+
+    <string name="subject_turkce">Türkçe</string>
+    <string name="subject_matematik">Matematik</string>
+    <string name="subject_fizik">Fizik</string>
+    <string name="subject_kimya">Kimya</string>
+    <string name="subject_biyoloji">Biyoloji</string>
+
+    <string name="filter_all">Tümü</string>
+    <string name="filter_pending">Tekrar Edilecek</string>
+    <string name="filter_solved">Çözüldü</string>
+    <string name="filter_favorites">Favoriler</string>
+
+    <string name="search_hint">Konu veya not ara…</string>
+    <string name="empty_subject_title">Bu derste henüz soru yok</string>
+    <string name="empty_subject_body">Yanlış yaptığın soruların fotoğrafını çek veya galeriden ekleyerek düzenli bir arşiv oluştur.</string>
+    <string name="empty_filter_title">Sonuç bulunamadı</string>
+    <string name="empty_filter_body">Arama kelimesini veya seçili filtreleri değiştirmeyi dene.</string>
+
+    <string name="add_title">Yeni Soru Ekle</string>
+    <string name="edit_title">Soruyu Düzenle</string>
+    <string name="label_exam_type">Sınav Türü</string>
+    <string name="label_subject">Ders</string>
+    <string name="label_topic">Konu (İsteğe bağlı)</string>
+    <string name="hint_topic">Örn: Problemler, Türev, Elektrik…</string>
+    <string name="label_suggested_topics">Hızlı Konu Seç</string>
+    <string name="label_error_reason">Hata Nedeni</string>
+    <string name="label_difficulty">Zorluk</string>
+    <string name="label_note">Çözüm Notu / İpucu</string>
+    <string name="hint_note">Doğru çözümün püf noktasını veya dikkat etmen gereken yeri yaz…</string>
+    <string name="label_status">Durum</string>
+    <string name="error_no_photo">Lütfen önce sorunun fotoğrafını ekle.</string>
+    <string name="error_save_failed">Soru kaydedilirken bir sorun oluştu.</string>
+    <string name="error_camera_unavailable">Kamera uygulaması başlatılamadı. Galeriden seçebilirsin.</string>
+
+    <string name="detail_title">Soru Detayı</string>
+    <string name="detail_zoom_hint">Yakınlaştırmak için çift dokun veya iki parmakla büyüt</string>
+    <string name="detail_delete_title">Soruyu silmek istiyor musun?</string>
+    <string name="detail_delete_message">Bu soru ve fotoğrafı cihazından kalıcı olarak silinecek.</string>
+    <string name="share_chooser_title">Soruyu Paylaş</string>
+
+    <string name="cd_back">Geri</string>
+    <string name="cd_add_question">Yeni soru ekle</string>
+    <string name="cd_question_photo">Soru fotoğrafı</string>
+    <string name="cd_favorite">Favori</string>
+    <string name="cd_toggle_layout">Görünümü değiştir</string>
+    <string name="cd_hero_banner">YKS çalışma görseli</string>
+    <string name="cd_empty_illustration">Boş defter görseli</string>
+    <string name="cd_rotate_image">Fotoğrafı 90 derece döndür</string>
+    <string name="cd_change_photo">Fotoğrafı değiştir</string>
+    <string name="cd_prev_question">Önceki soru</string>
+    <string name="cd_next_question">Sonraki soru</string>
+    <string name="cd_clear_search">Aramayı temizle</string>
+    <string name="cd_drive_sync">Google Drive senkronizasyonu</string>
+
+    <string name="drive_sync_title">Google Drive Senkronizasyonu</string>
+    <string name="drive_sync_subtitle">Sorularını ve fotoğraflarını kendi Google Drive hesabında (SoruDefteri_YKS klasöründe) güvenle eşitle.</string>
+    <string name="drive_sync_connect">Google Drive\'a Bağlan ve Eşitle</string>
+    <string name="drive_sync_now">Şimdi Senkronize Et</string>
+    <string name="drive_sync_disconnect">Bağlantıyı Kes</string>
+    <string name="drive_sync_in_progress">Senkronize ediliyor…</string>
+    <string name="drive_sync_never">Henüz senkronize edilmedi</string>
+    <string name="drive_sync_local_safe">Bağlantıyı kesmek cihazındaki soruları silmez.</string>
+    <string name="drive_sync_scope_note">Yalnızca bu uygulamanın oluşturduğu dosyalara (drive.file) erişilir.</string>
+
+    <string name="section_repeat">Tekrar</string>
+    <string name="repeat_level_hint">Tekrar aralığı seçimine göre belirlenir</string>
+    <string name="review_tab_today">Bugünkü Tekrarlar</string>
+    <string name="review_tab_pdf">Takviye Testi &amp; PDF</string>
+    <string name="review_btn_wrong">Yanlış Yaptım</string>
+    <string name="review_btn_correct">Doğru Yaptım</string>
+    <string name="review_show_note">Notu Göster</string>
+    <string name="review_hide_note">Notu Gizle</string>
+    <string name="review_undo">Geri Al</string>
+    <string name="review_empty_title">Bugünkü tekrarlar tamam!</string>
+    <string name="review_empty_body">Şu an günü gelmiş tekrar sorun yok. Dilersen tüm sorulardan öncelikli tekrar başlatabilir veya takviye PDF testi oluşturabilirsin.</string>
+    <string name="review_start_priority">Tüm Sorulardan Öncelikli Tekrar Başlat</string>
+    <string name="review_go_pdf">Takviye Testine Geç</string>
+    <string name="pdf_generate_btn">PDF Olarak Oluştur</string>
+    <string name="pdf_open_share">PDF\'i Aç / Paylaş</string>
+    <string name="pdf_evaluate_now">Testi Şimdi Değerlendir</string>
+    <string name="pdf_evaluate_title">PDF Testini Değerlendir</string>
+    <string name="pdf_save_and_update">Sonuçları Kaydet ve Algoritmayı Güncelle</string>
+</resources>

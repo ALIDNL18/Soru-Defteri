@@ -1,0 +1,6 @@
+{
+  "name": "Soru Defteri",
+  "description": "YKS Sayısal için TYT ve AYT derslerine göre yanlış soru fotoğraflarını kategorize edip saklama ve tekrar etme uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

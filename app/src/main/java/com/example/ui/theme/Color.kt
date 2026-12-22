@@ -1,0 +1,61 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Core Warm Academic Editorial Palette
+val InkNavy = Color(0xFF1A2B4C)
+val InkNavyDark = Color(0xFF101C33)
+val TytIndigo = Color(0xFF2D4F9E)
+val TytIndigoSoft = Color(0xFFE9EFFC)
+val AytTeal = Color(0xFF0E6E5B)
+val AytTealSoft = Color(0xFFE2F4F0)
+val WarmAmber = Color(0xFFC27A19)
+val WarmAmberSoft = Color(0xFFFDF2DF)
+
+// Surfaces (Light - Warm Study Paper)
+val PaperBackground = Color(0xFFF7F6F2)
+val PaperSurface = Color(0xFFFFFFFF)
+val PaperSurfaceVariant = Color(0xFFF0EEE8)
+val PaperOutline = Color(0xFFE4E0D7)
+val PaperOutlineSubtle = Color(0xFFECE9E1)
+val InkOnPaper = Color(0xFF181C24)
+val InkMuted = Color(0xFF606878)
+
+// Surfaces (Dark - Focused Night Desk)
+val NightBackground = Color(0xFF101318)
+val NightSurface = Color(0xFF181D25)
+val NightSurfaceVariant = Color(0xFF222834)
+val NightOutline = Color(0xFF2E3645)
+val NightOnSurface = Color(0xFFECEFF4)
+val NightMuted = Color(0xFF9BA5B8)
+
+// Status Colors
+val SolvedGreen = Color(0xFF1D7A52)
+val SolvedGreenSoft = Color(0xFFE4F5ED)
+val PendingCoral = Color(0xFFC45531)
+val PendingCoralSoft = Color(0xFFFCECE6)
+val FavoriteGold = Color(0xFFD49218)
+
+// Subject Highlighter Accents (Light)
+val TurkceAccent = Color(0xFFC85A32)
+val TurkceContainer = Color(0xFFFCECE6)
+val MatematikAccent = Color(0xFF2A5BD7)
+val MatematikContainer = Color(0xFFE8EFFE)
+val FizikAccent = Color(0xFFB87414)
+val FizikContainer = Color(0xFFFDF3E2)
+val KimyaAccent = Color(0xFF7B3EB3)
+val KimyaContainer = Color(0xFFF3EAFC)
+val BiyolojiAccent = Color(0xFF1E7E5A)
+val BiyolojiContainer = Color(0xFFE6F5EE)
+
+// Subject Highlighter Accents (Dark)
+val TurkceAccentDark = Color(0xFFFFA585)
+val TurkceContainerDark = Color(0xFF3E2219)
+val MatematikAccentDark = Color(0xFF9BB8FF)
+val MatematikContainerDark = Color(0xFF1C294A)
+val FizikAccentDark = Color(0xFFF5C16C)
+val FizikContainerDark = Color(0xFF3A2B14)
+val KimyaAccentDark = Color(0xFFD4A8FF)
+val KimyaContainerDark = Color(0xFF2E1E40)
+val BiyolojiAccentDark = Color(0xFF7FE0B8)
+val BiyolojiContainerDark = Color(0xFF16352A)
